@@ -2,7 +2,7 @@
 
 of Greek and English driven by alignment that Greg Crane has been working on
 
-* [new parallel reader](https://github.com/scaife-viewer/readhomer/issues/25)
+* [#25 new parallel reader](https://github.com/scaife-viewer/readhomer/issues/25)
 
 ### 2. standoff chunking / TOC
 
